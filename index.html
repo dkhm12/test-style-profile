@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyStyle Profile | Josh Mitchell</title>
+<style>
+  :root{
+    --cream:#faf7f2;
+    --cream-2:#f1ece2;
+    --panel:#efe6da;
+    --ink:#1e1e1e;
+    --muted:#6f6f6f;
+    --gold:#a9822f;
+    --rule:#e2dcd0;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+  h1,h2,h3{
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight:400;
+    margin:0;
+  }
+  .eyebrow{
+    letter-spacing:.12em;
+    font-size:11px;
+    color:var(--muted);
+    text-transform:uppercase;
+  }
+  /* HEADER */
+  header{
+    padding:36px 40px 0;
+    text-align:center;
+    position:relative;
+  }
+  .logo{
+    position:absolute;
+    left:40px;
+    top:36px;
+    font-family: Georgia, serif;
+    font-size:13px;
+    letter-spacing:.15em;
+    color:#8a8a8a;
+    text-align:left;
+    line-height:1.1;
+  }
+  .logo .mono{
+    font-size:22px;
+    display:block;
+    color:#c9c2b4;
+    font-weight:300;
+  }
+  .badge{
+    position:absolute;
+    right:40px;
+    top:44px;
+    font-size:11px;
+    color:#9a9a9a;
+    text-align:right;
+  }
+  .badge b{ color:#1c5aa8; letter-spacing:.02em; }
+  h1.title{
+    font-size:44px;
+    letter-spacing:.08em;
+  }
+  h2.subtitle{
+    font-size:20px;
+    letter-spacing:.15em;
+    margin-top:6px;
+    color:#2a2a2a;
+  }
+  .date{
+    margin-top:18px;
+    font-size:11px;
+    letter-spacing:.12em;
+    color:var(--muted);
+  }
+  nav{
+    margin-top:22px;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding-bottom:22px;
+    border-bottom:1px solid var(--rule);
+    font-size:12px;
+    letter-spacing:.08em;
+  }
+  nav a{
+    color:#2a2a2a;
+    text-decoration:none;
+  }
+  nav a:hover{ color:var(--gold); }
+
+  .intro{
+    max-width:600px;
+    margin:34px auto 0;
+    text-align:center;
+    font-size:14px;
+    color:#555;
+    padding:0 20px;
+  }
+
+  /* SECTION 1 */
+  section.expr{
+    max-width:1050px;
+    margin:56px auto 0;
+    padding:0 40px 60px;
+  }
+  .expr h2{
+    text-align:center;
+    font-size:30px;
+    letter-spacing:.06em;
+  }
+  .expr .headline{
+    text-align:center;
+    font-size:24px;
+    letter-spacing:.06em;
+    color:var(--gold);
+    font-weight:700;
+    margin-top:14px;
+    font-family: Georgia, serif;
+  }
+  .expr .taglist{
+    text-align:center;
+    font-size:11px;
+    letter-spacing:.1em;
+    color:var(--gold);
+    margin-top:8px;
+  }
+  .rule{
+    border:none;
+    border-top:1px solid var(--rule);
+    margin:26px 0 34px;
+  }
+  .photo-row{
+    display:flex;
+    width:100%;
+    height:400px;
+    overflow:hidden;
+  }
+  .photo-row img{
+    width:45%;
+    height:100%;
+    object-fit:cover;
+  }
+  .swatches{
+    display:flex;
+    width:55%;
+    height:100%;
+  }
+  .swatches div{
+    flex:1;
+  }
+  .info-panel{
+    margin-top:0;
+    background:var(--panel);
+    padding:34px 40px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px 40px;
+    position:relative;
+  }
+  .info-panel .full-row{
+    grid-column:1 / -1;
+    border-top:1px solid #ddd2bf;
+    margin-top:6px;
+    padding-top:18px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px 40px;
+  }
+  .info-item .label{
+    font-size:10px;
+    letter-spacing:.1em;
+    color:var(--gold);
+    text-transform:uppercase;
+    margin-bottom:4px;
+  }
+  .info-item .label.muted{ color:#8a8272; }
+  .info-item .value{
+    font-size:14px;
+    color:#2a2a2a;
+  }
+  .weweb-badge{
+    position:absolute;
+    right:16px;
+    bottom:16px;
+    background:#1c1c1c;
+    color:#fff;
+    font-size:11px;
+    padding:6px 10px;
+    border-radius:3px;
+  }
+
+  /* SECTION 2 - WHEEL */
+  section.wheel-section{
+    background:var(--cream-2);
+    padding:56px 40px 70px;
+  }
+  .wheel-section h2{
+    text-align:center;
+    font-size:28px;
+    letter-spacing:.06em;
+  }
+  .wheel-section .wheel-sub{
+    text-align:center;
+    font-size:11px;
+    letter-spacing:.1em;
+    color:var(--gold);
+    margin-top:14px;
+  }
+  .wheel-frame{
+    max-width:1050px;
+    margin:30px auto 0;
+    background:var(--panel);
+    padding:40px;
+    display:flex;
+    justify-content:center;
+  }
+  .wheel-frame svg{ max-width:560px; width:100%; height:auto; }
+
+  /* SECTION 3 - DOMINANT QUALITIES */
+  section.dominant{
+    max-width:1050px;
+    margin:0 auto;
+    padding:60px 40px 70px;
+  }
+  .dominant h2{
+    text-align:center;
+    font-size:28px;
+    letter-spacing:.06em;
+    padding-bottom:26px;
+    border-bottom:1px solid var(--rule);
+  }
+  .tabs{
+    display:flex;
+    gap:10px;
+    margin-top:30px;
+  }
+  .tabs button{
+    font-family:inherit;
+    font-size:12px;
+    letter-spacing:.08em;
+    padding:8px 18px;
+    border:1px solid var(--rule);
+    background:#fff;
+    cursor:pointer;
+    color:#555;
+    text-transform:uppercase;
+  }
+  .tabs button.active{
+    background:#e5e0d5;
+    border-color:#d8d2c3;
+    color:#1e1e1e;
+  }
+  .tab-copy{
+    margin-top:16px;
+    background:#fbfaf7;
+    border:1px solid var(--rule);
+    padding:26px 34px;
+    text-align:center;
+    font-size:13px;
+    line-height:1.7;
+    color:#444;
+  }
+  .collapsibles{
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .collapse{
+    background:#f4f2ee;
+    border:1px solid var(--rule);
+  }
+  .collapse summary{
+    list-style:none;
+    cursor:pointer;
+    padding:16px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:13px;
+    color:#333;
+  }
+  .collapse summary::-webkit-details-marker{ display:none; }
+  .collapse summary .plus{
+    font-size:18px;
+    color:#888;
+    transition:transform .2s;
+  }
+  .collapse[open] summary .plus{ transform:rotate(45deg); }
+  .collapse .body{
+    padding:0 20px 18px;
+    font-size:13px;
+    color:#555;
+    line-height:1.7;
+  }
+
+  .quad{
+    margin-top:26px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2px;
+    background:var(--rule);
+  }
+  .quad div{
+    background:var(--panel);
+    padding:30px 34px;
+    font-size:13px;
+    line-height:1.75;
+    text-align:center;
+    color:#3c3c3c;
+  }
+
+  footer{
+    text-align:right;
+    padding:20px 40px 40px;
+  }
+  footer span{
+    background:#1c1c1c;
+    color:#fff;
+    font-size:11px;
+    padding:6px 10px;
+    border-radius:3px;
+  }
+
+  @media (max-width:720px){
+    .logo, .badge{ position:static; text-align:center; margin-bottom:12px; }
+    header{ padding:24px 20px 0; }
+    h1.title{ font-size:30px; }
+    nav{ flex-wrap:wrap; gap:16px 24px; }
+    .photo-row{ flex-direction:column; height:auto; }
+    .photo-row img, .swatches{ width:100%; height:220px; }
+    .info-panel{ grid-template-columns:1fr; }
+    .info-panel .full-row{ grid-template-columns:1fr; }
+    .quad{ grid-template-columns:1fr; }
+    section.expr, section.dominant{ padding:0 20px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><span class="mono">S<br>R</span>styleroom</div>
+  <div class="badge"><img src="assets/colordna-logo.png" alt="Produced by colorDNA" style="height:22px;width:auto;"></div>
+  <h1 class="title">MYSTYLE PROFILE</h1>
+  <h2 class="subtitle">JOSH MITCHELL</h2>
+  <div class="date">DATE: 12th AUGUST 2026</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#expr">MY COLOUR EXPRESSION</a>
+    <a href="#wheel">COLOUR WHEEL</a>
+    <a href="#dominant">DOMINANT COLOUR QUALITIES</a>
+  </nav>
+  <p class="intro">My natural colouring, body proportions and lifestyle preferences allow me to present positive energy and my best self.</p>
+</header>
+
+<section class="expr" id="expr">
+  <h2>MY COLOUR EXPRESSION</h2>
+  <div class="headline">MODERATE NEUTRAL TEAL ASH</div>
+  <div class="taglist">MODERATE &middot; NEUTRAL &middot; TEAL ASH &nbsp;|&nbsp; DEEP WARM AUTUMN</div>
+  <hr class="rule">
+
+  <div class="photo-row">
+    <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=600&h=800&fit=crop" alt="Portrait">
+    <div class="swatches">
+      <div style="background:#3c2f26"></div>
+      <div style="background:#2b2b28"></div>
+      <div style="background:#171512"></div>
+      <div style="background:#d99e93"></div>
+      <div style="background:#cf8f8b"></div>
+      <div style="background:#c98884"></div>
+      <div style="background:#b57972"></div>
+      <div style="background:#a56d63"></div>
+      <div style="background:#9c6259"></div>
+      <div style="background:#c9c2b4"></div>
+      <div style="background:#4d5f57"></div>
+    </div>
+  </div>
+
+  <div class="info-panel">
+    <div class="info-item"><div class="label">LOREM IPSUM</div><div class="value">Lorem Ipsum</div></div>
+    <div class="info-item"><div class="label">LOREM IPSUM</div><div class="value">Lorem Ipsum</div></div>
+    <div class="info-item"><div class="label">LOREM IPSUM</div><div class="value">Lorem Ipsum</div></div>
+    <div class="info-item"><div class="label">LOREM IPSUM</div><div class="value">Lorem Ipsum</div></div>
+    <div class="full-row">
+      <div class="info-item"><div class="label muted">Lorem Ipsum</div><div class="value">Lorem Ipsum</div></div>
+      <div class="info-item"><div class="label muted">Lorem Ipsum</div><div class="value">Lorem Ipsum</div></div>
+    </div>
+    <span class="weweb-badge">Made with WeWeb</span>
+  </div>
+</section>
+
+<section class="wheel-section" id="wheel">
+  <h2>MY COLOUR WHEEL</h2>
+  <div class="wheel-sub">BLUE GREEN HUES &ndash; MEDIUM TONE LEVEL &ndash; MEDIUM SATURATION LEVEL &ndash; MODERATE CONTRAST</div>
+  <div class="wheel-frame">
+    <img src="assets/colour-wheel.png" alt="Colour wheel showing blue-green hue range" style="max-width:520px;width:100%;height:auto;">
+  </div>
+</section>
+
+<section class="dominant" id="dominant">
+  <h2>DOMINANT COLOUR QUALITIES</h2>
+
+  <div class="tabs" id="tabs">
+    <button class="active" data-i="0">ONE</button>
+    <button data-i="1">TWO</button>
+    <button data-i="2">THREE</button>
+    <button data-i="3">FOUR</button>
+  </div>
+
+  <div class="tab-copy" id="tab-copy">
+    Human colouring is made up of four qualities &ndash; hue (one or two of the twelve colours from the colour wheel), tone (lightness to darkness of the hue), saturation (clearness of the hue) plus the contrast of the qualities between the skin, hair and eyes.
+  </div>
+
+  <div class="collapsibles">
+    <details class="collapse">
+      <summary>Collapsible tab test <span class="plus">+</span></summary>
+      <div class="body">Additional detail about this colour quality would appear here, expanding to reveal more context on request.</div>
+    </details>
+    <details class="collapse">
+      <summary>Collapsible tab test <span class="plus">+</span></summary>
+      <div class="body">Additional detail about this colour quality would appear here, expanding to reveal more context on request.</div>
+    </details>
+  </div>
+
+  <div class="quad">
+    <div>Human colouring is made up of four qualities &ndash; hue (one or two of the twelve colours from the colour wheel), tone (lightness to darkness of the hue), saturation (clearness of the hue) plus the contrast of the qualities between the skin, hair and eyes.</div>
+    <div>The closer the qualities of the juxtaposed colours are to the qualities of your natural colouring, the greater the colour harmony will be. As a general rule, if three of the four qualities &ndash; hue, tone, saturation and contrast are the same or similar to the colour qualities of your skin, hair and eyes, a positive level of harmony and contrast will be achieved.</div>
+    <div>The palette is made up of rich and subdued, blended tones, with grey and blue&ndash;based dominant hues. Its natural elegance and refined sophistication is created from consistent muted and rustic tones, in monochromatic (single range of colour, light or dark, clear or dusty) and analogous combinations (colours either side of the monochromatic colour).</div>
+    <div>Matching the colour of your eyes is the simplest and most effective way of working out what hues create a high level of colour harmony with you. Colours with the same level of tone or saturation as either your skin, hair or eyes will also help create a high level of harmony.</div>
+  </div>
+</section>
+
+<footer><span>Made with WeWeb</span></footer>
+
+<script>
+  // Tabs
+  const tabBtns = document.querySelectorAll('#tabs button');
+  const tabCopy = document.getElementById('tab-copy');
+  const copyText = [
+    "Human colouring is made up of four qualities \u2013 hue (one or two of the twelve colours from the colour wheel), tone (lightness to darkness of the hue), saturation (clearness of the hue) plus the contrast of the qualities between the skin, hair and eyes.",
+    "The closer the qualities of the juxtaposed colours are to the qualities of your natural colouring, the greater the colour harmony will be.",
+    "The palette is made up of rich and subdued, blended tones, with grey and blue\u2013based dominant hues.",
+    "Matching the colour of your eyes is the simplest and most effective way of working out what hues create a high level of colour harmony with you."
+  ];
+  tabBtns.forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      tabBtns.forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      tabCopy.textContent = copyText[+btn.dataset.i];
+    });
+  });
+</script>
+
+</body>
+</html>
